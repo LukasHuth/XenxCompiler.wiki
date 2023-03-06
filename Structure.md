@@ -92,7 +92,7 @@ else
 ```
 ## inline variable binary operation
 ```
-<variable name> <operation> <value expression>
+<variable name> <operation> <value expression>;
 ```
 operations:
 - `+=`
