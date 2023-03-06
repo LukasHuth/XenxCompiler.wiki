@@ -47,6 +47,10 @@ operators:
 ```
 <variable name>
 ```
+### Function call with return type
+```
+<name>(<argument>,<argument>)
+```
 ## variable declaration
 ```
 <name>: <datatype>;
@@ -86,11 +90,16 @@ else
 ```
 <variable name>~~;
 ```
-## variable addition
+## inline variable binary operation
 ```
-<variable name>+=<value expression>;
+<variable name> <operation> <value expression>
 ```
-## variable subtraction
-```
-<variable name-=<value expression>;
-```
+operations:
+- `+=`
+- `-=`
+- `*=`
+- `/=`
+- `%=`
+- `^=`
+- `&=`
+- `|=`
