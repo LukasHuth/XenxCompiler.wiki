@@ -92,5 +92,5 @@ else
 ```
 ## variable subtraction
 ```
-<variable name-=<value expression>
+<variable name-=<value expression>;
 ```
